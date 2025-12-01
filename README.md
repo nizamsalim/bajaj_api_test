@@ -1,1 +1,1 @@
-## jar file at `build/libs/BajajTest.jar`
+## jar file at `output/BajajTest.jar`
